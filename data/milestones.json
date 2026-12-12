@@ -1,0 +1,145 @@
+[
+  {
+    "id": "m1",
+    "date": "2024-06",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "“Scuola Futura” Hackathon",
+      "it": "Hackathon “Scuola Futura”"
+    },
+    "text": {
+      "en": "Selected among 800 students for the hackathon in Alessandria, Italy.",
+      "it": "Selezionato tra 800 studenti per l'hackathon di Alessandria."
+    }
+  },
+  {
+    "id": "m2",
+    "date": "2025-07",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "Secondary School Diploma, 100/100",
+      "it": "Diploma di maturità, 100/100"
+    },
+    "text": {
+      "en": "Liceo Pascasino, Marsala, Italy, after five years (2020 – 2025).",
+      "it": "Liceo Pascasino, Marsala, dopo cinque anni (2020 – 2025)."
+    }
+  },
+  {
+    "id": "m3",
+    "date": "2025-09",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "Starts at IADT, Dublin",
+      "it": "Inizio all'IADT, Dublino"
+    },
+    "text": {
+      "en": "Bachelor of Business and Management (Honours), NFQ Level 8.",
+      "it": "Bachelor of Business and Management (Honours), NFQ Level 8."
+    }
+  },
+  {
+    "id": "m4",
+    "date": "2026-06",
+    "precision": "month",
+    "status": "done",
+    "title": {
+      "en": "Administrative Intern at Ri.Fra Srl",
+      "it": "Administrative Intern in Ri.Fra Srl"
+    },
+    "text": {
+      "en": "Two months supporting financial and administrative activities in Marsala, Italy.",
+      "it": "Due mesi a supporto delle attività finanziarie e amministrative a Marsala."
+    }
+  },
+  {
+    "id": "m5",
+    "date": "2026-09",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "Financial Statement Analyser",
+      "it": "Financial Statement Analyser"
+    },
+    "text": {
+      "en": "Python dashboard for financial statement analysis with a three-year forecasting model.",
+      "it": "Dashboard in Python per l'analisi di bilancio con modello di previsione a tre anni."
+    },
+    "proof": "https://github.com/manuelsalvoo/financial-statement-analyser"
+  },
+  {
+    "id": "m6",
+    "date": "2026-11",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "Finance Officer, Bingo Bash",
+      "it": "Finance Officer, Bingo Bash"
+    },
+    "text": {
+      "en": "Charity event: 107 tickets in three weeks, around €900 net profit for Beaumont Hospital.",
+      "it": "Evento di beneficenza: 107 biglietti in tre settimane, circa 900 € di utile netto per il Beaumont Hospital."
+    },
+    "proof": "https://github.com/manuelsalvoo/event-financials"
+  },
+  {
+    "id": "m7",
+    "date": "2026-12",
+    "precision": "month",
+    "status": "done",
+    "new": true,
+    "title": {
+      "en": "Bloomberg Essentials",
+      "it": "Bloomberg Essentials"
+    },
+    "text": {
+      "en": "Job simulation completed.",
+      "it": "Job simulation completata."
+    }
+  },
+  {
+    "id": "m8",
+    "date": "2028-02",
+    "precision": "year",
+    "status": "planned",
+    "title": {
+      "en": "Paris-Saclay (IUT de Sceaux)",
+      "it": "Paris-Saclay (IUT de Sceaux)"
+    },
+    "text": {
+      "en": "Erasmus exchange planned for the second semester of third year.",
+      "it": "Scambio Erasmus previsto nel secondo semestre del terzo anno."
+    }
+  },
+  {
+    "id": "m9",
+    "date": "2029-05",
+    "precision": "month",
+    "status": "planned",
+    "title": {
+      "en": "Graduation",
+      "it": "Laurea"
+    },
+    "text": {
+      "en": "Expected completion of the Bachelor at IADT.",
+      "it": "Conclusione prevista del Bachelor all'IADT."
+    }
+  },
+  {
+    "id": "m10",
+    "date": "2027-06",
+    "precision": "year",
+    "status": "planned",
+    "title": {
+      "en": "2–3 banking internships",
+      "it": "2–3 stage nel banking"
+    },
+    "text": {
+      "en": "Planning two to three more targeted internships in the banking sector.",
+      "it": "Pianifico altri due o tre stage mirati nel settore bancario."
+    }
+  }
+]

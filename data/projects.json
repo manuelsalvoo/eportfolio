@@ -1,0 +1,44 @@
+[
+  {
+    "id": "fsa",
+    "year": "2026",
+    "title": { "en": "Financial Statement Analyser", "it": "Financial Statement Analyser" },
+    "role": { "en": "Author", "it": "Autore" },
+    "stack": "Python, Pandas, Plotly, Streamlit",
+    "tags": ["Python", "Financial analysis"],
+    "summary": {
+      "en": "An interactive dashboard that analyses a company's financial performance and position: financial statements, profitability indicators and financial ratios.",
+      "it": "Una dashboard interattiva che analizza performance e posizione finanziaria di un'azienda: bilanci, indicatori di redditività e ratio finanziari."
+    },
+    "points": [
+      { "en": "Three-year forecasting model where users adjust assumptions and see the impact on projected statements and charts.", "it": "Modello di previsione a tre anni in cui l'utente modifica le ipotesi e vede l'effetto su bilanci previsionali e grafici." },
+      { "en": "Calculation logic written independently.", "it": "Logica di calcolo scritta in autonomia." }
+    ],
+    "links": [
+      { "label": { "en": "Code on GitHub", "it": "Codice su GitHub" }, "url": "https://github.com/manuelsalvoo/financial-statement-analyser" }
+    ]
+  },
+  {
+    "id": "bingo",
+    "year": "2026",
+    "title": { "en": "Bingo Bash, charity fundraising event", "it": "Bingo Bash, evento di raccolta fondi" },
+    "role": { "en": "Finance Officer, IADT", "it": "Finance Officer, IADT" },
+    "stack": "Spreadsheets, WBS, Gantt, RACI",
+    "tags": ["Spreadsheets", "Project planning", "Financial analysis"],
+    "summary": {
+      "en": "Led a three-person finance team: managed ticket pricing and income, built spreadsheet models and presented weekly sales reports.",
+      "it": "Ho guidato un team finanza di tre persone: prezzi e incassi dei biglietti, modelli su spreadsheet e report settimanali sulle vendite."
+    },
+    "result": {
+      "en": "107 tickets sold in three weeks, around €900 net profit for Beaumont Hospital.",
+      "it": "107 biglietti venduti in tre settimane, circa 900 € di utile netto per il Beaumont Hospital."
+    },
+    "points": [
+      { "en": "Planned the project with a WBS, Gantt chart, risk register and matrix, RACI matrix and stakeholder engagement.", "it": "Progetto pianificato con WBS, Gantt chart, risk register e matrix, RACI matrix e stakeholder engagement." }
+    ],
+    "links": [
+      { "label": { "en": "Financial models", "it": "Modelli finanziari" }, "url": "https://github.com/manuelsalvoo/event-financials" },
+      { "label": { "en": "Project plan", "it": "Piano di progetto" }, "url": "https://github.com/manuelsalvoo/event-project-planning" }
+    ]
+  }
+]

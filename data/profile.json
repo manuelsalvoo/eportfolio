@@ -1,0 +1,19 @@
+{
+  "name": "Manuel Salvo",
+  "email": "manuelsalvo2006@gmail.com",
+  "location": {
+    "en": "Dublin, Ireland – Marsala, Italy",
+    "it": "Dublino, Irlanda – Marsala, Italia"
+  },
+  "linkedin": "https://www.linkedin.com/in/manuelsalvoo",
+  "github": "https://github.com/manuelsalvoo",
+  "headline": {
+    "en": "Where finance meets code. Banking is next.",
+    "it": "Dove finanza e codice si incontrano. Prossima tappa: banca."
+  },
+  "summary": {
+    "en": "Second-year Business and Management student at the Institute of Art, Design and Technology, Dublin, focused on finance and financial markets. Builds Python tools for financial statement analysis and forecasting, and studies trading independently. Italian native speaker with English, Spanish and French, and German in progress.",
+    "it": "Studente del secondo anno di Business and Management all'Institute of Art, Design and Technology di Dublino, con focus su finanza e mercati finanziari. Costruisce strumenti in Python per l'analisi di bilancio e le previsioni, e studia trading in autonomia. Madrelingua italiano, con inglese, spagnolo e francese, e tedesco in corso."
+  },
+  "updated": "2026-12-12"
+}

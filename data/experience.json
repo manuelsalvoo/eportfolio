@@ -1,0 +1,14 @@
+[
+  {
+    "id": "rifra",
+    "role": { "en": "Administrative Intern", "it": "Administrative Intern" },
+    "org": "Ri.Fra Srl",
+    "place": { "en": "Marsala, Italy", "it": "Marsala, Italia" },
+    "period": { "en": "June – July 2026", "it": "Giugno – luglio 2026" },
+    "points": [
+      { "en": "Supported day-to-day financial and administrative activities of the company.", "it": "Ho supportato le attività finanziarie e amministrative quotidiane dell'azienda." },
+      { "en": "Organised company data and records, and updated and checked information on company assets.", "it": "Ho organizzato dati e documenti aziendali e aggiornato e verificato le informazioni sui beni aziendali." },
+      { "en": "Used TeamSystem management software for administrative operations.", "it": "Ho usato il software gestionale TeamSystem per le operazioni amministrative." }
+    ]
+  }
+]

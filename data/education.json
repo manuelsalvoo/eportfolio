@@ -1,0 +1,70 @@
+{
+  "items": [
+    {
+      "id": "iadt",
+      "school": "Institute of Art, Design and Technology (IADT)",
+      "place": {
+        "en": "Dublin, Ireland",
+        "it": "Dublino, Irlanda"
+      },
+      "period": {
+        "en": "2025 – 2029 (expected May 2029)",
+        "it": "2025 – 2029 (previsto maggio 2029)"
+      },
+      "title": {
+        "en": "Bachelor of Business and Management (Honours), NFQ Level 8",
+        "it": "Bachelor of Business and Management (Honours), NFQ Level 8"
+      },
+      "points": [
+        {
+          "en": "Finance modules across the programme, covering corporate finance and accounting, with economics and marketing.",
+          "it": "Moduli di finanza in tutto il percorso, con corporate finance e accounting, insieme a economia e marketing."
+        },
+        {
+          "en": "Erasmus exchange planned in the second semester of third year.",
+          "it": "Erasmus previsto nel secondo semestre del terzo anno."
+        }
+      ]
+    },
+    {
+      "id": "liceo",
+      "school": "Liceo Pascasino",
+      "place": {
+        "en": "Marsala, Italy",
+        "it": "Marsala, Italia"
+      },
+      "period": {
+        "en": "2020 – 2025",
+        "it": "2020 – 2025"
+      },
+      "title": {
+        "en": "Secondary School Diploma: 100/100",
+        "it": "Diploma di maturità: 100/100"
+      },
+      "points": [
+        {
+          "en": "Mathematics 8/10 in the final year (functions, limits, derivatives, maxima and minima, curve sketching).",
+          "it": "Matematica 8/10 nell'ultimo anno (funzioni, limiti, derivate, massimi e minimi, studio di funzione)."
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "en": "IELTS 6.5/9.",
+      "it": "IELTS 6.5/9."
+    },
+    {
+      "en": "Two two-week study programmes in the UK (University of Sussex, Brighton; Edinburgh).",
+      "it": "Due programmi di studio di due settimane nel Regno Unito (University of Sussex, Brighton; Edimburgo)."
+    },
+    {
+      "en": "Selected among 800 students for the “Scuola Futura” Hackathon, Alessandria, Italy (2024).",
+      "it": "Selezionato tra 800 studenti per l'Hackathon “Scuola Futura”, Alessandria (2024)."
+    },
+    {
+      "en": "Won three consecutive school Beach Volleyball tournaments.",
+      "it": "Vincitore di tre tornei scolastici consecutivi di Beach Volleyball."
+    }
+  ]
+}
