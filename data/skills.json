@@ -1,0 +1,243 @@
+{
+  "groups": [
+    {
+      "name": {
+        "en": "Finance",
+        "it": "Finanza"
+      },
+      "items": [
+        {
+          "en": "Financial statement analysis & forecasting",
+          "it": "Analisi di bilancio e previsioni"
+        },
+        {
+          "en": "Financial ratios (ROCE, ROE, profit margins, current ratio)",
+          "it": "Indici finanziari (ROCE, ROE, margini, current ratio)"
+        },
+        {
+          "en": "DCF valuation & sensitivity analysis",
+          "it": "Valutazione DCF e analisi di sensitività"
+        },
+        {
+          "en": "Credit risk analysis",
+          "it": "Analisi del rischio di credito"
+        },
+        {
+          "en": "Financial markets & trading (simulated competition, drawdown management)",
+          "it": "Mercati finanziari e trading (competizione simulata, gestione del drawdown)"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Technical",
+        "it": "Tecniche"
+      },
+      "items": [
+        {
+          "en": "Python (pandas, Streamlit, Plotly)",
+          "it": "Python (pandas, Streamlit, Plotly)"
+        },
+        {
+          "en": "Data analysis & visualisation",
+          "it": "Analisi e visualizzazione dei dati"
+        },
+        {
+          "en": "Excel",
+          "it": "Excel"
+        },
+        {
+          "en": "Bloomberg (introductory, through job simulations)",
+          "it": "Bloomberg (livello introduttivo, tramite simulazioni)"
+        },
+        {
+          "en": "TeamSystem",
+          "it": "TeamSystem"
+        },
+        {
+          "en": "Calculus",
+          "it": "Analisi matematica"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Project",
+        "it": "Progetto"
+      },
+      "items": [
+        {
+          "en": "Project planning (WBS, Gantt, RACI)",
+          "it": "Project planning (WBS, Gantt, RACI)"
+        },
+        {
+          "en": "Risk register & matrix",
+          "it": "Risk register e matrix"
+        },
+        {
+          "en": "Budgeting & reporting",
+          "it": "Budgeting e reporting"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Soft skills",
+        "it": "Competenze trasversali"
+      },
+      "items": [
+        {
+          "en": "Leadership: hackathon team of 4, Bingo Bash finance team",
+          "it": "Leadership: team dell'hackathon (4 persone), team finanza di Bingo Bash"
+        },
+        {
+          "en": "Teamwork: volleyball and basketball",
+          "it": "Lavoro in squadra: pallavolo e basket"
+        },
+        {
+          "en": "Consistency: four years of rowing",
+          "it": "Costanza: quattro anni di canottaggio"
+        }
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": {
+        "en": "Investment Banking Job Simulation, Bank of America (Forage)",
+        "it": "Investment Banking Job Simulation, Bank of America (Forage)"
+      },
+      "when": {
+        "en": "2026",
+        "it": "2026"
+      },
+      "new": true
+    },
+    {
+      "name": {
+        "en": "Sales and Trading Job Simulation, Bank of America (Forage)",
+        "it": "Sales and Trading Job Simulation, Bank of America (Forage)"
+      },
+      "when": {
+        "en": "2026",
+        "it": "2026"
+      },
+      "new": true
+    },
+    {
+      "name": {
+        "en": "Public and Private Credit Job Simulation, PGIM (Forage)",
+        "it": "Public and Private Credit Job Simulation, PGIM (Forage)"
+      },
+      "when": {
+        "en": "2026",
+        "it": "2026"
+      },
+      "new": true
+    },
+    {
+      "name": {
+        "en": "Risk Job Simulation, Goldman Sachs (Forage)",
+        "it": "Risk Job Simulation, Goldman Sachs (Forage)"
+      },
+      "when": {
+        "en": "2026",
+        "it": "2026"
+      },
+      "new": true
+    },
+    {
+      "name": {
+        "en": "ForTraders 24/7 Weekly Clash (simulated)",
+        "it": "ForTraders 24/7 Weekly Clash (simulato)"
+      },
+      "when": {
+        "en": "95th of 2,767 · +39.7% · max drawdown 10%",
+        "it": "95° su 2.767 · +39,7% · drawdown massimo 10%"
+      },
+      "new": true
+    },
+    {
+      "name": {
+        "en": "IELTS 6.5/9",
+        "it": "IELTS 6.5/9"
+      },
+      "when": {
+        "en": "English language certificate",
+        "it": "Certificazione di lingua inglese"
+      }
+    },
+    {
+      "name": {
+        "en": "Secondary School Diploma, Liceo Pascasino",
+        "it": "Diploma di maturità, Liceo Pascasino"
+      },
+      "when": {
+        "en": "100/100",
+        "it": "100/100"
+      }
+    },
+    {
+      "name": {
+        "en": "GPA, IADT",
+        "it": "Media, IADT"
+      },
+      "when": {
+        "en": "3.92/4.00",
+        "it": "3,92/4"
+      }
+    }
+  ],
+  "languages": [
+    {
+      "lang": {
+        "en": "Italian",
+        "it": "Italiano"
+      },
+      "level": {
+        "en": "Native",
+        "it": "Madrelingua"
+      }
+    },
+    {
+      "lang": {
+        "en": "English",
+        "it": "Inglese"
+      },
+      "level": {
+        "en": "Advanced, IELTS 6.5",
+        "it": "Avanzato, IELTS 6.5"
+      }
+    },
+    {
+      "lang": {
+        "en": "Spanish",
+        "it": "Spagnolo"
+      },
+      "level": {
+        "en": "Intermediate",
+        "it": "Intermedio"
+      }
+    },
+    {
+      "lang": {
+        "en": "French",
+        "it": "Francese"
+      },
+      "level": {
+        "en": "Intermediate",
+        "it": "Intermedio"
+      }
+    },
+    {
+      "lang": {
+        "en": "German",
+        "it": "Tedesco"
+      },
+      "level": {
+        "en": "Beginner, in progress",
+        "it": "Principiante, in corso"
+      }
+    }
+  ]
+}

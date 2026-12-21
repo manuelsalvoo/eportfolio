@@ -1,0 +1,175 @@
+[
+  {
+    "id": "m1",
+    "date": "2024-06",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "“Scuola Futura” Hackathon",
+      "it": "Hackathon “Scuola Futura”"
+    },
+    "text": {
+      "en": "Selected among 800 students for the hackathon in Alessandria, Italy.",
+      "it": "Selezionato tra 800 studenti per l'hackathon di Alessandria."
+    }
+  },
+  {
+    "id": "m2",
+    "date": "2025-07",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "Secondary School Diploma, 100/100",
+      "it": "Diploma di maturità, 100/100"
+    },
+    "text": {
+      "en": "Liceo Pascasino, Marsala, Italy, after five years (2020 – 2025).",
+      "it": "Liceo Pascasino, Marsala, dopo cinque anni (2020 – 2025)."
+    }
+  },
+  {
+    "id": "m3",
+    "date": "2025-09",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "Starts at IADT, Dublin",
+      "it": "Inizio all'IADT, Dublino"
+    },
+    "text": {
+      "en": "Bachelor of Business and Management (Honours), NFQ Level 8.",
+      "it": "Bachelor of Business and Management (Honours), NFQ Level 8."
+    }
+  },
+  {
+    "id": "m4",
+    "date": "2026-06",
+    "precision": "month",
+    "status": "done",
+    "title": {
+      "en": "Administrative Intern at Ri.Fra Srl",
+      "it": "Administrative Intern in Ri.Fra Srl"
+    },
+    "text": {
+      "en": "Two months on fixed asset depreciation, inventory reconciliation and records in Marsala, Italy.",
+      "it": "Due mesi su ammortamento dei beni, riconciliazione dell'inventario e registri a Marsala."
+    }
+  },
+  {
+    "id": "m5",
+    "date": "2026-09",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "Financial Statement Analyser",
+      "it": "Financial Statement Analyser"
+    },
+    "text": {
+      "en": "Python dashboard for financial statement analysis with a three-year forecasting model.",
+      "it": "Dashboard in Python per l'analisi di bilancio con modello di previsione a tre anni."
+    },
+    "proof": "https://github.com/manuelsalvoo/financial-statement-analyser"
+  },
+  {
+    "id": "m6",
+    "date": "2026-11",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "Finance Officer, Bingo Bash",
+      "it": "Finance Officer, Bingo Bash"
+    },
+    "text": {
+      "en": "Charity event: 107 tickets sold in three weeks, €856 raised for Beaumont Hospital.",
+      "it": "Evento di beneficenza: 107 biglietti venduti in tre settimane, 856 € raccolti per il Beaumont Hospital."
+    },
+    "proof": "https://github.com/manuelsalvoo/event-financials"
+  },
+  {
+    "id": "m7",
+    "date": "2026-12",
+    "precision": "year",
+    "status": "done",
+    "new": true,
+    "title": {
+      "en": "Four banking and markets simulations",
+      "it": "Quattro simulazioni di banking e mercati"
+    },
+    "text": {
+      "en": "Bank of America (Investment Banking, Sales and Trading), PGIM and Goldman Sachs Risk.",
+      "it": "Bank of America (Investment Banking, Sales and Trading), PGIM e Goldman Sachs Risk."
+    }
+  },
+  {
+    "id": "m8",
+    "date": "2028-02",
+    "precision": "year",
+    "status": "planned",
+    "title": {
+      "en": "Paris-Saclay (IUT de Sceaux)",
+      "it": "Paris-Saclay (IUT de Sceaux)"
+    },
+    "text": {
+      "en": "Erasmus exchange planned for the second semester of third year.",
+      "it": "Scambio Erasmus previsto nel secondo semestre del terzo anno."
+    }
+  },
+  {
+    "id": "m9",
+    "date": "2029-05",
+    "precision": "month",
+    "status": "planned",
+    "title": {
+      "en": "Graduation",
+      "it": "Laurea"
+    },
+    "text": {
+      "en": "Expected completion of the Bachelor at IADT.",
+      "it": "Conclusione prevista del Bachelor all'IADT."
+    }
+  },
+  {
+    "id": "m10",
+    "date": "2027-06",
+    "precision": "year",
+    "status": "planned",
+    "title": {
+      "en": "2–3 banking internships",
+      "it": "2–3 stage nel banking"
+    },
+    "text": {
+      "en": "Planning two to three more targeted internships in the banking sector.",
+      "it": "Pianifico altri due o tre stage mirati nel settore bancario."
+    }
+  },
+  {
+    "id": "m11",
+    "date": "2026-12",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "ForTraders 24/7 Weekly Clash",
+      "it": "ForTraders 24/7 Weekly Clash"
+    },
+    "text": {
+      "en": "Ranked 95th of 2,767 traders, +39.7% in one week, maximum drawdown 10% (simulated).",
+      "it": "95° su 2.767 trader, +39,7% in una settimana, drawdown massimo 10% (simulato)."
+    },
+    "new": true
+  },
+  {
+    "id": "m11",
+    "date": "2026-12",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "ForTraders 24/7 Weekly Clash",
+      "it": "ForTraders 24/7 Weekly Clash"
+    },
+    "text": {
+      "en": "Ranked 95th of 2,767 traders, +39.7% in one week, maximum drawdown 10% (simulated).",
+      "it": "95° su 2.767 trader, +39,7% in una settimana, drawdown massimo 10% (simulato)."
+    },
+    "new": true
+  }
+]
