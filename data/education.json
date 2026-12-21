@@ -1,0 +1,66 @@
+{
+  "items": [
+    {
+      "id": "iadt",
+      "school": "Institute of Art, Design and Technology (IADT)",
+      "place": {
+        "en": "Dublin, Ireland",
+        "it": "Dublino, Irlanda"
+      },
+      "period": {
+        "en": "2025 – 2029 (expected May 2029)",
+        "it": "2025 – 2029 (previsto maggio 2029)"
+      },
+      "title": {
+        "en": "Bachelor of Business and Management (Honours), NFQ Level 8",
+        "it": "Bachelor of Business and Management (Honours), NFQ Level 8"
+      },
+      "points": [
+        {
+          "en": "GPA 3.92/4.00.",
+          "it": "GPA 3,92/4."
+        },
+        {
+          "en": "Finance modules across the programme, covering corporate finance and accounting, alongside economics and marketing.",
+          "it": "Moduli di finanza lungo il percorso, con contenuti di corporate finance e contabilità, affiancati da economia e marketing."
+        },
+        {
+          "en": "Planned Erasmus exchange at Paris-Saclay University (IUT de Sceaux) in the second semester of the third year.",
+          "it": "Scambio Erasmus previsto presso l’Université Paris-Saclay (IUT de Sceaux) nel secondo semestre del terzo anno."
+        }
+      ]
+    },
+    {
+      "id": "liceo",
+      "school": "Liceo Pascasino",
+      "place": {
+        "en": "Marsala, Italy",
+        "it": "Marsala, Italia"
+      },
+      "period": {
+        "en": "2020 – 2025",
+        "it": "2020 – 2025"
+      },
+      "title": {
+        "en": "Secondary School Diploma: 100/100",
+        "it": "Diploma di maturità: 100/100"
+      },
+      "points": [
+        {
+          "en": "Mathematics 8/10 (advanced calculus and probability); Physics 8/10 (mechanics and electromagnetism).",
+          "it": "Matematica 8/10 (analisi avanzata e probabilità); Fisica 8/10 (meccanica ed elettromagnetismo)."
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "en": "IELTS 6.5/9.",
+      "it": "IELTS 6.5/9."
+    },
+    {
+      "en": "Two two-week study programmes in the UK (University of Sussex, Brighton; Edinburgh).",
+      "it": "Due programmi di studio di due settimane nel Regno Unito (University of Sussex, Brighton; Edimburgo)."
+    }
+  ]
+}
