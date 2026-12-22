@@ -1,0 +1,70 @@
+[
+  {
+    "meta": {
+      "en": "4 years · 5 regatta podiums",
+      "it": "4 anni · 5 podi in regata"
+    },
+    "name": {
+      "en": "Rowing",
+      "it": "Canottaggio"
+    },
+    "points": [
+      {
+        "en": "Competed in single sculls and double sculls.",
+        "it": "Ho gareggiato nel singolo e nel doppio."
+      },
+      {
+        "en": "Five regatta podium finishes: one win, three second places and one third place.",
+        "it": "Ho ottenuto cinque podi in regata: una vittoria, tre secondi posti e un terzo posto."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "en": "IADT team · Division 3 to Division 2",
+      "it": "Squadra IADT · dalla Divisione 3 alla Divisione 2"
+    },
+    "name": {
+      "en": "Volleyball",
+      "it": "Pallavolo"
+    },
+    "points": [
+      {
+        "en": "Part of the IADT team promoted from Division 3 to Division 2 after finishing second in the league.",
+        "it": "Faccio parte della squadra IADT promossa dalla Divisione 3 alla Divisione 2 dopo il secondo posto in campionato."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "en": "3 consecutive school titles",
+      "it": "3 titoli scolastici consecutivi"
+    },
+    "name": {
+      "en": "Beach volleyball",
+      "it": "Beach volley"
+    },
+    "points": [
+      {
+        "en": "Won three consecutive school titles, plus one silver and one bronze medal; the bronze competition involved around 50 teams.",
+        "it": "Ho vinto tre titoli scolastici consecutivi, oltre a un argento e un bronzo; alla competizione per il bronzo partecipavano circa 50 squadre."
+      }
+    ]
+  },
+  {
+    "meta": {
+      "en": "7 years · shooting guard",
+      "it": "7 anni · guardia tiratrice"
+    },
+    "name": {
+      "en": "Basketball",
+      "it": "Basket"
+    },
+    "points": [
+      {
+        "en": "Seven years of playing experience; league champion and medal winner at the Marsala student championships.",
+        "it": "Ho giocato per sette anni; ho vinto un campionato e ottenuto una medaglia ai campionati studenteschi di Marsala."
+      }
+    ]
+  }
+]

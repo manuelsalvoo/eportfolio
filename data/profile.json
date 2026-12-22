@@ -1,0 +1,41 @@
+{
+  "name": "Manuel Salvo",
+  "email": "manuelsalvo2006@gmail.com",
+  "location": {
+    "en": "Dublin, Ireland · Marsala, Italy",
+    "it": "Dublino, Irlanda · Marsala, Italia"
+  },
+  "linkedin": "https://www.linkedin.com/in/manuelsalvoo",
+  "github": "https://github.com/manuelsalvoo",
+  "headline": {
+    "en": "In Pursuit of Alpha.",
+    "it": "Oltre il rendimento, l’eccellenza."
+  },
+  "summary": {
+    "en": "Second-year Business and Management student at IADT, Dublin (GPA 3.92). I build Python tools for financial analysis, compete in trading competitions and study investment banking through hands-on simulations.",
+    "it": "Sono uno studente del secondo anno di Business and Management all’IADT di Dublino (GPA 3,92/4). Sviluppo strumenti in Python per l’analisi finanziaria, partecipo a competizioni di trading e approfondisco l’investment banking attraverso simulazioni pratiche."
+  },
+  "updated": "2026-12-21",
+  "about": {
+    "en": "I am an Italian student based in Dublin, studying Business and Management at IADT. I am interested in investment banking and trading, and I learn by building: a financial statement analyser in Python, DCF models from banking simulations, and competition in a simulated trading tournament. Outside finance I row, play volleyball and basketball, and I like competing in teams and individually.",
+    "it": "Studio Business and Management all’IADT di Dublino e mi sto concentrando su investment banking e trading. Metto in pratica ciò che apprendo sviluppando un analizzatore di bilanci in Python, costruendo modelli DCF attraverso simulazioni bancarie e partecipando a competizioni di trading simulato. Fuori dalla finanza pratico canottaggio, pallavolo e basket: sport che mi hanno insegnato a competere, collaborare e mantenere costanza."
+  },
+  "highlights": [
+    {
+      "en": "GPA 3.92/4.00",
+      "it": "Media 3,92/4"
+    },
+    {
+      "en": "95th of 2,767 in the ForTraders 24/7 Weekly Clash (+39.7%, max drawdown 10%)",
+      "it": "95° su 2.767 nel ForTraders 24/7 Weekly Clash (+39,7%, drawdown massimo 10%)"
+    },
+    {
+      "en": "4 banking and markets simulations (Bank of America, PGIM, Goldman Sachs)",
+      "it": "4 simulazioni di banking e mercati (Bank of America, PGIM, Goldman Sachs)"
+    },
+    {
+      "en": "24 years of asset records analysed at Ri.Fra",
+      "it": "24 anni di registri dei beni analizzati in Ri.Fra"
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "groups": [
+    {
+      "name": {
+        "en": "Finance",
+        "it": "Finanza"
+      },
+      "items": [
+        {
+          "en": "Financial statement analysis & forecasting",
+          "it": "Analisi di bilancio e previsioni"
+        },
+        {
+          "en": "Financial ratios (ROCE, ROE, profit margins, current ratio)",
+          "it": "Indici finanziari (ROCE, ROE, margini, current ratio)"
+        },
+        {
+          "en": "DCF valuation & sensitivity analysis",
+          "it": "Valutazione DCF e analisi di sensitività"
+        },
+        {
+          "en": "Credit risk analysis",
+          "it": "Analisi del rischio di credito"
+        },
+        {
+          "en": "Financial markets & trading (simulated competition, drawdown management)",
+          "it": "Mercati finanziari e trading (competizione simulata, gestione del drawdown)"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Technical",
+        "it": "Tecniche"
+      },
+      "items": [
+        {
+          "en": "Python (pandas, Streamlit, Plotly)",
+          "it": "Python (pandas, Streamlit, Plotly)"
+        },
+        {
+          "en": "AI-assisted development: Claude Code and ChatGPT",
+          "it": "Sviluppo assistito dall’AI: Claude Code e ChatGPT"
+        },
+        {
+          "en": "Data analysis & visualisation",
+          "it": "Analisi e visualizzazione dei dati"
+        },
+        {
+          "en": "Excel",
+          "it": "Excel"
+        },
+        {
+          "en": "Bloomberg (introductory, through job simulations)",
+          "it": "Bloomberg (livello introduttivo, tramite simulazioni)"
+        },
+        {
+          "en": "TeamSystem",
+          "it": "TeamSystem"
+        },
+        {
+          "en": "Calculus",
+          "it": "Analisi matematica"
+        },
+        {
+          "en": "Basic statistics",
+          "it": "Statistica di base"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Project Planning",
+        "it": "Project Planning"
+      },
+      "items": [
+        {
+          "en": "Project planning (WBS, Gantt, RACI)",
+          "it": "Project planning (WBS, Gantt, RACI)"
+        },
+        {
+          "en": "Risk register & matrix",
+          "it": "Risk register e matrix"
+        },
+        {
+          "en": "Budgeting & reporting",
+          "it": "Budgeting e reporting"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Soft skills",
+        "it": "Competenze trasversali"
+      },
+      "items": [
+        {
+          "en": "Leadership: hackathon team of 4, Bingo Bash finance team",
+          "it": "Leadership: team dell'hackathon (4 persone), team finanza di Bingo Bash"
+        },
+        {
+          "en": "Teamwork: volleyball and basketball",
+          "it": "Lavoro in squadra: pallavolo e basket"
+        },
+        {
+          "en": "Consistency: four years of rowing",
+          "it": "Costanza: quattro anni di canottaggio"
+        }
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": {
+        "en": "Investment Banking Job Simulation, Bank of America (Forage)",
+        "it": "Investment Banking Job Simulation, Bank of America (Forage)"
+      },
+      "when": {
+        "en": "2026",
+        "it": "2026"
+      },
+      "new": true,
+      "description": {
+        "en": "Screened four potential acquisition targets and built a five-year DCF valuation of Nintendo, including WACC and exit-multiple sensitivity analysis.",
+        "it": "Ho selezionato quattro potenziali target di acquisizione e costruito una valutazione DCF a cinque anni di Nintendo, con analisi di sensitività su WACC ed exit multiple."
+      }
+    },
+    {
+      "name": {
+        "en": "Sales and Trading Job Simulation, Bank of America (Forage)",
+        "it": "Sales and Trading Job Simulation, Bank of America (Forage)"
+      },
+      "when": {
+        "en": "2026",
+        "it": "2026"
+      },
+      "new": true,
+      "description": {
+        "en": "Analysed market trends, returns and volatility using Excel and Bloomberg; explored trade execution improvements and process automation.",
+        "it": "Ho analizzato trend di mercato, rendimenti e volatilità con Excel e Bloomberg; ho valutato miglioramenti nell’esecuzione degli ordini e nell’automazione dei processi."
+      }
+    },
+    {
+      "name": {
+        "en": "Public and Private Credit Job Simulation, PGIM (Forage)",
+        "it": "Public and Private Credit Job Simulation, PGIM (Forage)"
+      },
+      "when": {
+        "en": "2026",
+        "it": "2026"
+      },
+      "new": true,
+      "description": {
+        "en": "Reviewed company financial statements, cash flow and adjusted EBITDA, then compared portfolio KPIs and assessed a sector-allocation change.",
+        "it": "Ho esaminato bilanci, cash flow ed EBITDA rettificato, confrontato i KPI di portafoglio e valutato una modifica dell’allocazione settoriale."
+      }
+    },
+    {
+      "name": {
+        "en": "Risk Job Simulation, Goldman Sachs (Forage)",
+        "it": "Risk Job Simulation, Goldman Sachs (Forage)"
+      },
+      "when": {
+        "en": "2026",
+        "it": "2026"
+      },
+      "new": true,
+      "description": {
+        "en": "Assessed credit risk across four client profiles and evaluated a Florida real-estate investment, matching mitigation measures to identified risks.",
+        "it": "Ho valutato il rischio di credito di quattro profili cliente e un investimento immobiliare in Florida, associando misure di mitigazione ai rischi individuati."
+      }
+    },
+    {
+      "name": {
+        "en": "ForTraders 24/7 Weekly Clash (simulated)",
+        "it": "ForTraders 24/7 Weekly Clash (simulato)"
+      },
+      "when": {
+        "en": "95th of 2,767 · +39.7% · max drawdown 10%",
+        "it": "95° su 2.767 · +39,7% · drawdown massimo 10%"
+      },
+      "new": true,
+      "description": {
+        "en": "Applied a liquidity-focused trading approach, analysing liquidity pools and order-flow context with Level II market depth and Bookmap heatmaps; monitored drawdown and risk during the simulated tournament.",
+        "it": "Ho applicato un approccio di trading basato sulla liquidità, analizzando aree di liquidità e flussi degli ordini tramite profondità di mercato Level II e heatmap di Bookmap; ho monitorato drawdown e rischio durante il torneo simulato."
+      }
+    },
+    {
+      "name": {
+        "en": "IELTS 6.5/9",
+        "it": "IELTS 6.5/9"
+      },
+      "when": {
+        "en": "English language certificate",
+        "it": "Certificazione di lingua inglese"
+      },
+      "description": {
+        "en": "English-language proficiency certification · Overall band score 6.5/9.",
+        "it": "Certificazione di competenza linguistica in inglese · punteggio complessivo 6.5/9."
+      }
+    },
+    {
+      "name": {
+        "en": "Secondary School Diploma, Liceo Pascasino",
+        "it": "Diploma di maturità, Liceo Pascasino"
+      },
+      "when": {
+        "en": "100/100",
+        "it": "100/100"
+      },
+      "description": {
+        "en": "Liceo Pascasino final diploma grade: 100/100, awarded on 30 June 2025.",
+        "it": "Voto finale del diploma al Liceo Pascasino: 100/100, conseguito il 30 giugno 2025."
+      }
+    },
+    {
+      "name": {
+        "en": "GPA, IADT",
+        "it": "Media, IADT"
+      },
+      "when": {
+        "en": "3.92/4.00",
+        "it": "3,92/4"
+      },
+      "description": {
+        "en": "Current academic performance at IADT (GPA scale: 0–4.00).",
+        "it": "Rendimento accademico attuale all’IADT (scala GPA: 0–4,00)."
+      }
+    }
+  ],
+  "languages": [
+    {
+      "lang": {
+        "en": "Italian",
+        "it": "Italiano"
+      },
+      "level": {
+        "en": "Native",
+        "it": "Madrelingua"
+      }
+    },
+    {
+      "lang": {
+        "en": "English",
+        "it": "Inglese"
+      },
+      "level": {
+        "en": "Advanced, IELTS 6.5",
+        "it": "Avanzato, IELTS 6.5"
+      }
+    },
+    {
+      "lang": {
+        "en": "Spanish",
+        "it": "Spagnolo"
+      },
+      "level": {
+        "en": "Intermediate, B1/B2",
+        "it": "Intermedio, B1/B2"
+      }
+    },
+    {
+      "lang": {
+        "en": "French",
+        "it": "Francese"
+      },
+      "level": {
+        "en": "Intermediate, B1/B2",
+        "it": "Intermedio, B1/B2"
+      }
+    },
+    {
+      "lang": {
+        "en": "German",
+        "it": "Tedesco"
+      },
+      "level": {
+        "en": "Beginner, A1",
+        "it": "Principiante, A1"
+      }
+    }
+  ]
+}

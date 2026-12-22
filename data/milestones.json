@@ -1,0 +1,188 @@
+[
+  {
+    "id": "edinburgh",
+    "date": "2022-01",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "Study programme · Edinburgh",
+      "it": "Programma di studio · Edimburgo"
+    },
+    "text": {
+      "en": "Two-week study programme in Edinburgh, United Kingdom (2022).",
+      "it": "Programma di studio di due settimane a Edimburgo, Regno Unito (2022)."
+    }
+  },
+  {
+    "id": "sussex",
+    "date": "2023-01",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "Study programme · University of Sussex, Brighton",
+      "it": "Programma di studio · University of Sussex, Brighton"
+    },
+    "text": {
+      "en": "Two-week study programme in Brighton, United Kingdom (2023).",
+      "it": "Programma di studio di due settimane a Brighton, Regno Unito (2023)."
+    }
+  },
+  {
+    "id": "m1",
+    "date": "2024-06",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "“Scuola Futura” Hackathon",
+      "it": "Hackathon “Scuola Futura”"
+    },
+    "text": {
+      "en": "Selected among 800 students for the hackathon in Alessandria, Italy.",
+      "it": "Selezionato tra 800 studenti per l'hackathon di Alessandria."
+    }
+  },
+  {
+    "id": "m2",
+    "date": "2025-06-30",
+    "precision": "day",
+    "status": "done",
+    "title": {
+      "en": "Secondary School Diploma, 100/100",
+      "it": "Diploma di maturità, 100/100"
+    },
+    "text": {
+      "en": "Diploma awarded on 30 June 2025, Liceo Pascasino, Marsala, Italy (final grade: 100/100).",
+      "it": "Diploma conseguito il 30 giugno 2025 al Liceo Pascasino di Marsala (voto finale: 100/100)."
+    }
+  },
+  {
+    "id": "m3",
+    "date": "2025-09-11",
+    "precision": "day",
+    "status": "done",
+    "title": {
+      "en": "Starts at IADT, Dublin",
+      "it": "Inizio all'IADT, Dublino"
+    },
+    "text": {
+      "en": "Started the Bachelor of Business and Management (Honours), NFQ Level 8, on 11 September 2025.",
+      "it": "Ho iniziato il Bachelor of Business and Management (Honours), NFQ Level 8, l’11 settembre 2025."
+    }
+  },
+  {
+    "id": "m4",
+    "date": "2026-06",
+    "precision": "month",
+    "status": "done",
+    "title": {
+      "en": "Administrative Intern at Ri.Fra Srl",
+      "it": "Administrative Intern in Ri.Fra Srl"
+    },
+    "text": {
+      "en": "One-month administrative internship focused on fixed asset depreciation, inventory reconciliation and records in Marsala, Italy.",
+      "it": "Tirocinio amministrativo di un mese, dedicato ad ammortamento dei beni strumentali, riconciliazione dell’inventario e gestione dei registri a Marsala."
+    }
+  },
+  {
+    "id": "m5",
+    "date": "2026-09",
+    "precision": "year",
+    "status": "done",
+    "title": {
+      "en": "Financial Statement Analyser",
+      "it": "Financial Statement Analyser"
+    },
+    "text": {
+      "en": "Python dashboard for financial statement analysis with a three-year forecasting model.",
+      "it": "Dashboard in Python per l'analisi di bilancio con modello di previsione a tre anni."
+    },
+    "proof": "https://github.com/manuelsalvoo/financial-statement-analyser"
+  },
+  {
+    "id": "fortraders",
+    "date": "2026-12",
+    "precision": "month",
+    "status": "done",
+    "title": {
+      "en": "ForTraders 24/7 Weekly Clash",
+      "it": "ForTraders 24/7 Weekly Clash"
+    },
+    "text": {
+      "en": "December 2026 simulated trading tournament: 95th of 2,767 participants, +39.7% return and 10% maximum drawdown.",
+      "it": "Torneo di trading simulato di dicembre 2026: 95° su 2.767 partecipanti, rendimento +39,7% e drawdown massimo del 10%."
+    },
+    "new": true
+  },
+  {
+    "id": "m6",
+    "date": "2026-12",
+    "precision": "month",
+    "status": "done",
+    "title": {
+      "en": "Bingo Bash · Finance Officer",
+      "it": "Bingo Bash · Finance Officer"
+    },
+    "text": {
+      "en": "Finance Officer from October to December 2026. Led a three-person finance team; 107 tickets sold and €856 raised for Beaumont Hospital.",
+      "it": "Finance Officer da ottobre a dicembre 2026. Ho guidato un team finanziario di tre persone; 107 biglietti venduti e 856 € raccolti per il Beaumont Hospital."
+    },
+    "proof": "https://github.com/manuelsalvoo/event-financials"
+  },
+  {
+    "id": "m7",
+    "date": "2026-12",
+    "precision": "month",
+    "status": "done",
+    "new": true,
+    "title": {
+      "en": "Four banking and markets simulations",
+      "it": "Quattro simulazioni di banking e mercati"
+    },
+    "text": {
+      "en": "Completed four job simulations: Bank of America (Investment Banking and Sales & Trading), PGIM and Goldman Sachs Risk.",
+      "it": "Ho completato quattro job simulation: Bank of America (Investment Banking e Sales & Trading), PGIM e Goldman Sachs Risk."
+    }
+  },
+  {
+    "id": "m10",
+    "date": "2027-06",
+    "precision": "month",
+    "status": "planned",
+    "title": {
+      "en": "Banking internships · Summer 2027",
+      "it": "Stage nel banking · Estate 2027"
+    },
+    "text": {
+      "en": "Planned internship experience in the banking and financial services sector during Summer 2027.",
+      "it": "Stage programmati nel settore bancario e dei servizi finanziari per l’estate 2027."
+    }
+  },
+  {
+    "id": "m8",
+    "date": "2028-02",
+    "precision": "year",
+    "status": "planned",
+    "title": {
+      "en": "Paris-Saclay (IUT de Sceaux)",
+      "it": "Paris-Saclay (IUT de Sceaux)"
+    },
+    "text": {
+      "en": "Erasmus exchange planned for the second semester of third year.",
+      "it": "Scambio Erasmus previsto nel secondo semestre del terzo anno."
+    }
+  },
+  {
+    "id": "m9",
+    "date": "2029-09",
+    "precision": "month",
+    "status": "planned",
+    "title": {
+      "en": "Graduation",
+      "it": "Laurea"
+    },
+    "text": {
+      "en": "Expected completion of the Bachelor at IADT in September 2029.",
+      "it": "Conclusione prevista del Bachelor all’IADT a settembre 2029."
+    }
+  }
+]
