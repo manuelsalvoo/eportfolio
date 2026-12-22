@@ -15,7 +15,7 @@ Then open `http://localhost:8000`.
 - `index.html`: layout, styles, interactions and language/theme controls.
 - `data/`: bilingual content (profile, projects, experience, education, skills, milestones, goals and sports).
 - `assets/signature.png`: transparent, cropped signature used in the top navigation.
-- `assets/`: add the two CV PDFs here:
+- `assets/`:
   - `Manuel_Salvo_CV_EN.pdf`
   - `Manuel_Salvo_CV_IT.pdf`
 
